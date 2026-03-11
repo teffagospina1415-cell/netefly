@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BODYS — Moda que te define</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a href="#" class="header__logo">BODYS<span>.</span></a>
+
+      <nav class="header__nav" id="nav">
+        <a href="#categorias">Categorías</a>
+        <a href="#productos">Colección</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn-cart" id="btnCart" aria-label="Abrir carrito">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="btn-menu" id="btnMenu" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg">
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content container">
+      <p class="hero__eyebrow fade-up">Nueva Colección 2026</p>
+      <h1 class="hero__title fade-up">Bodys que<br /><em>te definen</em></h1>
+      <p class="hero__subtitle fade-up">Diseños exclusivos para cada momento.<br />Elegancia, comodidad y estilo en cada detalle.</p>
+      <div class="hero__ctas fade-up">
+        <a href="#productos" class="btn btn--primary">Ver Colección</a>
+        <a href="#categorias" class="btn btn--ghost">Explorar Categorías</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- BANNER STRIP -->
+  <div class="strip">
+    <div class="strip__track">
+      <span>Envío gratis en pedidos +$50</span>
+      <span class="strip__dot">✦</span>
+      <span>Devoluciones gratis 30 días</span>
+      <span class="strip__dot">✦</span>
+      <span>Nueva colección disponible</span>
+      <span class="strip__dot">✦</span>
+      <span>Envío gratis en pedidos +$50</span>
+      <span class="strip__dot">✦</span>
+      <span>Devoluciones gratis 30 días</span>
+      <span class="strip__dot">✦</span>
+      <span>Nueva colección disponible</span>
+      <span class="strip__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- CATEGORÍAS -->
+  <section class="categorias section" id="categorias">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Explora</p>
+        <h2 class="section-title">Nuestra Colección</h2>
+      </div>
+      <div class="categorias__grid">
+        <article class="cat-card reveal" data-filter="basicos">
+          <div class="cat-card__img cat-card__img--1"></div>
+          <div class="cat-card__body">
+            <h3>Básicos Premium</h3>
+            <p>Esenciales de temporada</p>
+            <button class="cat-card__link" data-filter="basicos">Ver todo →</button>
+          </div>
+        </article>
+        <article class="cat-card reveal" data-filter="encaje">
+          <div class="cat-card__img cat-card__img--2"></div>
+          <div class="cat-card__body">
+            <h3>Encaje & Seda</h3>
+            <p>Elegancia sin igual</p>
+            <button class="cat-card__link" data-filter="encaje">Ver todo →</button>
+          </div>
+        </article>
+        <article class="cat-card reveal" data-filter="deportivo">
+          <div class="cat-card__img cat-card__img--3"></div>
+          <div class="cat-card__body">
+            <h3>Deportivo</h3>
+            <p>Rendimiento y estilo</p>
+            <button class="cat-card__link" data-filter="deportivo">Ver todo →</button>
+          </div>
+        </article>
+        <article class="cat-card reveal" data-filter="limitada">
+          <div class="cat-card__img cat-card__img--4"></div>
+          <div class="cat-card__body">
+            <h3>Edición Limitada</h3>
+            <p>Piezas exclusivas</p>
+            <button class="cat-card__link" data-filter="limitada">Ver todo →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section class="productos section" id="productos">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Colección</p>
+        <h2 class="section-title">Productos Destacados</h2>
+      </div>
+
+      <!-- FILTROS -->
+      <div class="filtros reveal">
+        <button class="filtro-btn active" data-filter="all">Todos</button>
+        <button class="filtro-btn" data-filter="basicos">Básicos</button>
+        <button class="filtro-btn" data-filter="encaje">Encaje</button>
+        <button class="filtro-btn" data-filter="deportivo">Deportivo</button>
+        <button class="filtro-btn" data-filter="limitada">Ed. Limitada</button>
+      </div>
+
+      <!-- GRID DE PRODUCTOS -->
+      <div class="productos__grid" id="productosGrid">
+
+        <article class="prod-card reveal" data-cat="basicos" data-id="1" data-name="Body Básico Negro" data-price="29.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--1"></div>
+            <span class="prod-badge prod-badge--new">Nuevo</span>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="1" data-name="Body Básico Negro" data-price="29.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Básicos</p>
+            <h3 class="prod-name">Body Básico Negro</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>XS</span><span>S</span><span>M</span><span>L</span>
+              </div>
+              <p class="prod-price">$29.99</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" data-cat="encaje" data-id="2" data-name="Body Encaje Rosa" data-price="54.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--2"></div>
+            <span class="prod-badge prod-badge--hot">Popular</span>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="2" data-name="Body Encaje Rosa" data-price="54.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Encaje</p>
+            <h3 class="prod-name">Body Encaje Rosa</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>XS</span><span>S</span><span>M</span>
+              </div>
+              <p class="prod-price">$54.99</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" data-cat="deportivo" data-id="3" data-name="Body Sport Nude" data-price="39.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--3"></div>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="3" data-name="Body Sport Nude" data-price="39.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Deportivo</p>
+            <h3 class="prod-name">Body Sport Nude</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>S</span><span>M</span><span>L</span><span>XL</span>
+              </div>
+              <p class="prod-price">$39.99</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" data-cat="limitada" data-id="4" data-name="Body Satén Dorado" data-price="89.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--4"></div>
+            <span class="prod-badge prod-badge--limited">Limitado</span>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="4" data-name="Body Satén Dorado" data-price="89.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Ed. Limitada</p>
+            <h3 class="prod-name">Body Satén Dorado</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>XS</span><span>S</span><span>M</span>
+              </div>
+              <p class="prod-price">$89.99</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" data-cat="basicos" data-id="5" data-name="Body Manga Larga Blanco" data-price="34.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--5"></div>
+            <span class="prod-badge prod-badge--sale">-20%</span>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="5" data-name="Body Manga Larga Blanco" data-price="34.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Básicos</p>
+            <h3 class="prod-name">Body Manga Larga Blanco</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>XS</span><span>S</span><span>M</span><span>L</span>
+              </div>
+              <div class="prod-price-wrap">
+                <p class="prod-price">$34.99</p>
+                <p class="prod-price-old">$43.99</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" data-cat="encaje" data-id="6" data-name="Body Encaje Negro Premium" data-price="69.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--6"></div>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="6" data-name="Body Encaje Negro Premium" data-price="69.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Encaje</p>
+            <h3 class="prod-name">Body Encaje Negro Premium</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>S</span><span>M</span><span>L</span>
+              </div>
+              <p class="prod-price">$69.99</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" data-cat="deportivo" data-id="7" data-name="Body Deportivo Coral" data-price="44.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--7"></div>
+            <span class="prod-badge prod-badge--new">Nuevo</span>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="7" data-name="Body Deportivo Coral" data-price="44.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Deportivo</p>
+            <h3 class="prod-name">Body Deportivo Coral</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span>
+              </div>
+              <p class="prod-price">$44.99</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod-card reveal" data-cat="limitada" data-id="8" data-name="Body Terciopelo Burdeos" data-price="99.99">
+          <div class="prod-card__img-wrap">
+            <div class="prod-card__img prod-img--8"></div>
+            <span class="prod-badge prod-badge--limited">Limitado</span>
+            <div class="prod-card__overlay">
+              <button class="btn-quick-add" data-id="8" data-name="Body Terciopelo Burdeos" data-price="99.99">Agregar al carrito</button>
+            </div>
+          </div>
+          <div class="prod-card__info">
+            <p class="prod-cat">Ed. Limitada</p>
+            <h3 class="prod-name">Body Terciopelo Burdeos</h3>
+            <div class="prod-bottom">
+              <div class="prod-sizes">
+                <span>XS</span><span>S</span><span>M</span>
+              </div>
+              <p class="prod-price">$99.99</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ ELEGIRNOS -->
+  <section class="nosotros section" id="nosotros">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Nuestra promesa</p>
+        <h2 class="section-title">Por qué elegirnos</h2>
+      </div>
+      <div class="nosotros__grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </div>
+          <h3>Envío Gratis</h3>
+          <p>En todos los pedidos mayores a $50. Entrega en 24-48h a toda España.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <h3>Devoluciones Fáciles</h3>
+          <p>30 días para cambios y devoluciones sin preguntas. Tu satisfacción es primero.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>Calidad Premium</h3>
+          <p>Materiales de primera selección. Cada body pasa por control de calidad riguroso.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+            </svg>
+          </div>
+          <h3>Hecho con Amor</h3>
+          <p>Diseños originales creados para realzar tu figura. Moda consciente y sostenible.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER PROMO -->
+  <section class="promo-banner reveal">
+    <div class="promo-banner__bg"></div>
+    <div class="container promo-banner__content">
+      <p class="section-eyebrow">Oferta especial</p>
+      <h2>20% de descuento<br />en tu primera compra</h2>
+      <p>Usa el código <strong>BODYS20</strong> al finalizar tu pedido</p>
+      <a href="#productos" class="btn btn--primary">Comprar ahora</a>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter section" id="contacto">
+    <div class="container">
+      <div class="newsletter__inner reveal">
+        <div class="newsletter__text">
+          <p class="section-eyebrow">Mantente al día</p>
+          <h2>Únete a nuestra comunidad</h2>
+          <p>Recibe primero las nuevas colecciones, ofertas exclusivas y consejos de moda.</p>
+        </div>
+        <form class="newsletter__form" id="newsletterForm">
+          <div class="form-group">
+            <input type="email" placeholder="Tu correo electrónico" required />
+            <button type="submit" class="btn btn--primary">Suscribirme</button>
+          </div>
+          <p class="form-note">Sin spam, solo lo mejor. Puedes darte de baja cuando quieras.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">BODYS<span>.</span></a>
+          <p>Moda que te define. Colecciones exclusivas de bodys para cada mujer y cada momento.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.27-5.35 1.27-5.35s-.32-.65-.32-1.61c0-1.51.88-2.64 1.97-2.64.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.64-.26 1.09.54 1.97 1.6 1.97 1.92 0 3.4-2.02 3.4-4.95 0-2.59-1.86-4.4-4.51-4.4-3.07 0-4.87 2.3-4.87 4.68 0 .93.36 1.92.8 2.46.09.11.1.2.07.31-.08.34-.27 1.09-.3 1.24-.05.2-.17.24-.38.15-1.42-.66-2.3-2.75-2.3-4.43 0-3.6 2.61-6.9 7.53-6.9 3.95 0 7.02 2.82 7.02 6.58 0 3.92-2.47 7.08-5.91 7.08-1.15 0-2.24-.6-2.61-1.3l-.71 2.64c-.26.99-.95 2.22-1.41 2.97.06.02.12.03.18.04.54.12 1.1.18 1.67.18 5.52 0 10-4.48 10-10S17.52 2 12 2z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <h4>Colecciones</h4>
+          <ul>
+            <li><a href="#" data-filter="basicos">Básicos Premium</a></li>
+            <li><a href="#" data-filter="encaje">Encaje & Seda</a></li>
+            <li><a href="#" data-filter="deportivo">Deportivo</a></li>
+            <li><a href="#" data-filter="limitada">Edición Limitada</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#">Guía de tallas</a></li>
+            <li><a href="#">Envíos y devoluciones</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__links">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Sobre nosotros</a></li>
+            <li><a href="#">Sostenibilidad</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Afiliados</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 BODYS. Todos los derechos reservados.</p>
+        <div class="footer__legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CARRITO LATERAL -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras">
+    <div class="cart-drawer__header">
+      <h2>Tu carrito <span id="cartCount">(0)</span></h2>
+      <button class="cart-close" id="cartClose" aria-label="Cerrar carrito">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-drawer__items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <p>Tu carrito está vacío</p>
+        <a href="#productos" class="btn btn--primary" id="continueShopping">Ver productos</a>
+      </div>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="cart-shipping">
+        <span>Envío</span>
+        <span id="cartShipping">Gratis</span>
+      </div>
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn--primary btn--full">Finalizar compra</button>
+      <button class="btn btn--ghost btn--full" id="continueBtn">Seguir comprando</button>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
