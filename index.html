@@ -3,503 +3,512 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BODYS — Moda que te define</title>
+  <title>Karen Corrales · UGC Creator</title>
+  <meta name="description" content="Karen Corrales — Creadora de contenido UGC. Conecta tu marca con audiencias reales a través de contenido auténtico y poderoso." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
 
-  <!-- HEADER -->
+  <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
   <header class="header" id="header">
-    <div class="header__inner container">
-      <a href="#" class="header__logo">BODYS<span>.</span></a>
-
-      <nav class="header__nav" id="nav">
-        <a href="#categorias">Categorías</a>
-        <a href="#productos">Colección</a>
-        <a href="#nosotros">Nosotros</a>
-        <a href="#contacto">Contacto</a>
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo">
+        Karen <span>Corrales</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#inicio" class="nav__link">Inicio</a>
+        <a href="#portafolio" class="nav__link">Portafolio</a>
+        <a href="#metricas" class="nav__link">Métricas</a>
+        <a href="#planes" class="nav__link">Planes</a>
+        <a href="#contacto" class="nav__link nav__cta">Contacto</a>
       </nav>
-
-      <div class="header__actions">
-        <button class="btn-cart" id="btnCart" aria-label="Abrir carrito">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
-            <line x1="3" y1="6" x2="21" y2="6"/>
-            <path d="M16 10a4 4 0 01-8 0"/>
-          </svg>
-          <span class="cart-badge" id="cartBadge">0</span>
-        </button>
-        <button class="btn-menu" id="btnMenu" aria-label="Abrir menú">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <!-- HERO -->
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
   <section class="hero" id="inicio">
-    <div class="hero__bg">
-      <div class="hero__overlay"></div>
-    </div>
-    <div class="hero__content container">
-      <p class="hero__eyebrow fade-up">Nueva Colección 2026</p>
-      <h1 class="hero__title fade-up">Bodys que<br /><em>te definen</em></h1>
-      <p class="hero__subtitle fade-up">Diseños exclusivos para cada momento.<br />Elegancia, comodidad y estilo en cada detalle.</p>
-      <div class="hero__ctas fade-up">
-        <a href="#productos" class="btn btn--primary">Ver Colección</a>
-        <a href="#categorias" class="btn btn--ghost">Explorar Categorías</a>
+    <canvas id="hero-canvas"></canvas>
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+
+    <div class="container hero__content">
+      <p class="hero__eyebrow reveal-up">✦ UGC Creator &amp; Brand Storyteller</p>
+      <h1 class="hero__title reveal-up" style="--delay:0.1s">
+        Contenido que <em>conecta</em>,<br/>resultados que <em>impactan</em>
+      </h1>
+      <p class="hero__sub reveal-up" style="--delay:0.2s">
+        Soy Karen Corrales, creadora de contenido UGC. Ayudo a marcas a contar historias reales que convierten seguidores en clientes.
+      </p>
+      <div class="hero__actions reveal-up" style="--delay:0.3s">
+        <a href="#portafolio" class="btn btn--primary">Ver portafolio</a>
+        <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20me%20interesa%20trabajar%20contigo%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="btn btn--outline">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.091.538 4.059 1.478 5.772L0 24l6.395-1.667A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.67-.513-5.197-1.407l-.372-.22-3.797.993.997-3.693-.241-.381A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          Hablemos
+        </a>
+      </div>
+      <div class="hero__badges reveal-up" style="--delay:0.4s">
+        <span class="badge">✓ Entrega rápida</span>
+        <span class="badge">✓ Revisiones incluidas</span>
+        <span class="badge">✓ Contenido original</span>
       </div>
     </div>
-    <div class="hero__scroll-hint">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
+    <div class="hero__scroll">
+      <div class="hero__scroll-dot"></div>
     </div>
   </section>
 
-  <!-- BANNER STRIP -->
-  <div class="strip">
+  <!-- ═══════════════════════════ STRIP ═══════════════════════════ -->
+  <div class="strip" aria-hidden="true">
     <div class="strip__track">
-      <span>Envío gratis en pedidos +$50</span>
-      <span class="strip__dot">✦</span>
-      <span>Devoluciones gratis 30 días</span>
-      <span class="strip__dot">✦</span>
-      <span>Nueva colección disponible</span>
-      <span class="strip__dot">✦</span>
-      <span>Envío gratis en pedidos +$50</span>
-      <span class="strip__dot">✦</span>
-      <span>Devoluciones gratis 30 días</span>
-      <span class="strip__dot">✦</span>
-      <span>Nueva colección disponible</span>
-      <span class="strip__dot">✦</span>
+      <span>UGC Creator</span><span class="strip__dot">✦</span>
+      <span>Contenido Digital</span><span class="strip__dot">✦</span>
+      <span>Marca Personal</span><span class="strip__dot">✦</span>
+      <span>Storytelling</span><span class="strip__dot">✦</span>
+      <span>Reels &amp; Videos</span><span class="strip__dot">✦</span>
+      <span>UGC Creator</span><span class="strip__dot">✦</span>
+      <span>Contenido Digital</span><span class="strip__dot">✦</span>
+      <span>Marca Personal</span><span class="strip__dot">✦</span>
+      <span>Storytelling</span><span class="strip__dot">✦</span>
+      <span>Reels &amp; Videos</span><span class="strip__dot">✦</span>
     </div>
   </div>
 
-  <!-- CATEGORÍAS -->
-  <section class="categorias section" id="categorias">
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__image reveal-left">
+        <div class="about__img-wrap">
+          <div class="about__img-placeholder">
+            <span>📸</span>
+            <p>Tu foto aquí</p>
+          </div>
+          <div class="about__img-badge">
+            <strong>200+</strong>
+            <span>marcas</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__text reveal-right">
+        <p class="section__eyebrow">Sobre mí</p>
+        <h2 class="section__title">Hola, soy <em>Karen</em> ✦</h2>
+        <p class="about__desc">
+          Soy creadora de contenido UGC especializada en conectar marcas con personas reales. Con más de <strong>200 colaboraciones</strong> exitosas, creo videos auténticos que generan confianza, engagement y ventas.
+        </p>
+        <p class="about__desc">
+          Mi enfoque va más allá de una simple grabación — entiendo la psicología del consumidor y creo piezas que realmente convierten.
+        </p>
+        <div class="about__tags">
+          <span class="tag">Video UGC</span>
+          <span class="tag">Reels</span>
+          <span class="tag">Unboxing</span>
+          <span class="tag">Tutoriales</span>
+          <span class="tag">Testimoniales</span>
+          <span class="tag">Storytelling</span>
+        </div>
+        <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20quiero%20saber%20m%C3%A1s%20sobre%20ti" target="_blank" rel="noopener" class="btn btn--primary">Trabajemos juntos →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PORTFOLIO ═══════════════════════════ -->
+  <section class="portfolio section" id="portafolio">
     <div class="container">
-      <div class="section-header reveal">
-        <p class="section-eyebrow">Explora</p>
-        <h2 class="section-title">Nuestra Colección</h2>
+      <div class="section__header reveal-up">
+        <p class="section__eyebrow">Portafolio</p>
+        <h2 class="section__title">Mi trabajo en <em>acción</em></h2>
+        <p class="section__desc">Cada pieza cuenta una historia. Descubre cómo ayudo a las marcas a conectar de manera auténtica.</p>
       </div>
-      <div class="categorias__grid">
-        <article class="cat-card reveal" data-filter="basicos">
-          <div class="cat-card__img cat-card__img--1"></div>
-          <div class="cat-card__body">
-            <h3>Básicos Premium</h3>
-            <p>Esenciales de temporada</p>
-            <button class="cat-card__link" data-filter="basicos">Ver todo →</button>
+
+      <div class="portfolio__filters reveal-up">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="ugc">UGC</button>
+        <button class="filter-btn" data-filter="reels">Reels</button>
+        <button class="filter-btn" data-filter="publicidad">Publicidad</button>
+      </div>
+
+      <div class="portfolio__grid">
+        <article class="port-card tilt-card" data-category="ugc">
+          <div class="port-card__video">
+            <div class="port-card__thumb">
+              <div class="port-card__play">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <span class="port-card__cat">UGC</span>
+            </div>
+          </div>
+          <div class="port-card__info">
+            <h3>Skincare Routine Auténtica</h3>
+            <p>Video review de 60s para marca de skincare. +45K views orgánicos.</p>
           </div>
         </article>
-        <article class="cat-card reveal" data-filter="encaje">
-          <div class="cat-card__img cat-card__img--2"></div>
-          <div class="cat-card__body">
-            <h3>Encaje & Seda</h3>
-            <p>Elegancia sin igual</p>
-            <button class="cat-card__link" data-filter="encaje">Ver todo →</button>
+
+        <article class="port-card tilt-card" data-category="reels">
+          <div class="port-card__video">
+            <div class="port-card__thumb port-card__thumb--2">
+              <div class="port-card__play">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <span class="port-card__cat">Reel</span>
+            </div>
+          </div>
+          <div class="port-card__info">
+            <h3>Lifestyle Reel Moda</h3>
+            <p>Reel dinámico para marca de ropa. +200K reproducciones en 48h.</p>
           </div>
         </article>
-        <article class="cat-card reveal" data-filter="deportivo">
-          <div class="cat-card__img cat-card__img--3"></div>
-          <div class="cat-card__body">
-            <h3>Deportivo</h3>
-            <p>Rendimiento y estilo</p>
-            <button class="cat-card__link" data-filter="deportivo">Ver todo →</button>
+
+        <article class="port-card tilt-card" data-category="ugc">
+          <div class="port-card__video">
+            <div class="port-card__thumb port-card__thumb--3">
+              <div class="port-card__play">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <span class="port-card__cat">UGC</span>
+            </div>
+          </div>
+          <div class="port-card__info">
+            <h3>Unboxing Premium</h3>
+            <p>Unboxing emocional para joyería de lujo. Tasa de conversión +12%.</p>
           </div>
         </article>
-        <article class="cat-card reveal" data-filter="limitada">
-          <div class="cat-card__img cat-card__img--4"></div>
-          <div class="cat-card__body">
-            <h3>Edición Limitada</h3>
-            <p>Piezas exclusivas</p>
-            <button class="cat-card__link" data-filter="limitada">Ver todo →</button>
+
+        <article class="port-card tilt-card" data-category="publicidad">
+          <div class="port-card__video">
+            <div class="port-card__thumb port-card__thumb--4">
+              <div class="port-card__play">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <span class="port-card__cat">Publicidad</span>
+            </div>
+          </div>
+          <div class="port-card__info">
+            <h3>Ad creativo para Meta</h3>
+            <p>Video ad para campaña de performance. ROAS 4.2x en primera semana.</p>
           </div>
         </article>
+
+        <article class="port-card tilt-card" data-category="reels">
+          <div class="port-card__video">
+            <div class="port-card__thumb port-card__thumb--5">
+              <div class="port-card__play">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <span class="port-card__cat">Reel</span>
+            </div>
+          </div>
+          <div class="port-card__info">
+            <h3>Tutorial Belleza Viral</h3>
+            <p>Tutorial paso a paso que se viralizó con +500K compartidos.</p>
+          </div>
+        </article>
+
+        <article class="port-card tilt-card" data-category="publicidad">
+          <div class="port-card__video">
+            <div class="port-card__thumb port-card__thumb--6">
+              <div class="port-card__play">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <span class="port-card__cat">Publicidad</span>
+            </div>
+          </div>
+          <div class="port-card__info">
+            <h3>Campaña Lanzamiento</h3>
+            <p>Contenido para lanzamiento de producto. +1,200 unidades vendidas.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="portfolio__cta reveal-up">
+        <p>¿Quieres ver más trabajos?</p>
+        <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20quisiera%20ver%20m%C3%A1s%20de%20tu%20portafolio" target="_blank" rel="noopener" class="btn btn--primary">Solicitar portafolio completo</a>
       </div>
     </div>
   </section>
 
-  <!-- PRODUCTOS -->
-  <section class="productos section" id="productos">
+  <!-- ═══════════════════════════ MÉTRICAS ═══════════════════════════ -->
+  <section class="metrics section" id="metricas">
+    <div class="blob blob--4"></div>
     <div class="container">
-      <div class="section-header reveal">
-        <p class="section-eyebrow">Colección</p>
-        <h2 class="section-title">Productos Destacados</h2>
+      <div class="section__header reveal-up">
+        <p class="section__eyebrow">Estadísticas</p>
+        <h2 class="section__title">Resultados <em>reales</em>,<br/>clientes reales</h2>
+        <p class="section__desc">Números que demuestran que el contenido auténtico sí funciona.</p>
       </div>
 
-      <!-- FILTROS -->
-      <div class="filtros reveal">
-        <button class="filtro-btn active" data-filter="all">Todos</button>
-        <button class="filtro-btn" data-filter="basicos">Básicos</button>
-        <button class="filtro-btn" data-filter="encaje">Encaje</button>
-        <button class="filtro-btn" data-filter="deportivo">Deportivo</button>
-        <button class="filtro-btn" data-filter="limitada">Ed. Limitada</button>
+      <div class="counters reveal-up">
+        <div class="counter-card">
+          <div class="counter-card__icon">🌟</div>
+          <div class="counter-card__num" data-target="50" data-suffix="K+">0</div>
+          <div class="counter-card__label">Seguidores totales</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-card__icon">🤝</div>
+          <div class="counter-card__num" data-target="200" data-suffix="+">0</div>
+          <div class="counter-card__label">Marcas colaboradas</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-card__icon">📈</div>
+          <div class="counter-card__num" data-target="95" data-suffix="%">0</div>
+          <div class="counter-card__label">Clientes satisfechos</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-card__icon">💬</div>
+          <div class="counter-card__num" data-target="85" data-suffix="%">0</div>
+          <div class="counter-card__label">Tasa de engagement</div>
+        </div>
       </div>
 
-      <!-- GRID DE PRODUCTOS -->
-      <div class="productos__grid" id="productosGrid">
+      <div class="section__header section__header--mid reveal-up">
+        <h3 class="section__subtitle">Resultados de <em>clientes</em></h3>
+      </div>
+      <div class="results__grid">
+        <div class="result-card reveal-up" style="--delay:0s">
+          <div class="result-card__logo">💄</div>
+          <div class="result-card__brand">Marca de Belleza</div>
+          <div class="result-card__metrics">
+            <div class="metric">
+              <span class="metric__val">+340%</span>
+              <span class="metric__label">En ventas</span>
+            </div>
+            <div class="metric">
+              <span class="metric__val">1.2M</span>
+              <span class="metric__label">Vistas orgánicas</span>
+            </div>
+          </div>
+          <p class="result-card__quote">"Karen transformó nuestra estrategia de contenido. Las ventas se triplicaron en un mes."</p>
+          <p class="result-card__author">— Directora de Marketing</p>
+        </div>
 
-        <article class="prod-card reveal" data-cat="basicos" data-id="1" data-name="Body Básico Negro" data-price="29.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--1"></div>
-            <span class="prod-badge prod-badge--new">Nuevo</span>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="1" data-name="Body Básico Negro" data-price="29.99">Agregar al carrito</button>
+        <div class="result-card result-card--featured reveal-up" style="--delay:0.1s">
+          <div class="result-card__logo">👗</div>
+          <div class="result-card__brand">Tienda de Moda</div>
+          <div class="result-card__metrics">
+            <div class="metric">
+              <span class="metric__val">4.2x</span>
+              <span class="metric__label">ROAS en Meta Ads</span>
+            </div>
+            <div class="metric">
+              <span class="metric__val">+85%</span>
+              <span class="metric__label">CTR en anuncios</span>
             </div>
           </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Básicos</p>
-            <h3 class="prod-name">Body Básico Negro</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>XS</span><span>S</span><span>M</span><span>L</span>
-              </div>
-              <p class="prod-price">$29.99</p>
-            </div>
-          </div>
-        </article>
+          <p class="result-card__quote">"El contenido UGC de Karen es el mejor que hemos usado. Auténtico, profesional y que realmente convierte."</p>
+          <p class="result-card__author">— CEO de la marca</p>
+        </div>
 
-        <article class="prod-card reveal" data-cat="encaje" data-id="2" data-name="Body Encaje Rosa" data-price="54.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--2"></div>
-            <span class="prod-badge prod-badge--hot">Popular</span>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="2" data-name="Body Encaje Rosa" data-price="54.99">Agregar al carrito</button>
+        <div class="result-card reveal-up" style="--delay:0.2s">
+          <div class="result-card__logo">✨</div>
+          <div class="result-card__brand">Marca de Skincare</div>
+          <div class="result-card__metrics">
+            <div class="metric">
+              <span class="metric__val">+12%</span>
+              <span class="metric__label">Tasa de conversión</span>
+            </div>
+            <div class="metric">
+              <span class="metric__val">50K</span>
+              <span class="metric__label">Nuevos seguidores</span>
             </div>
           </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Encaje</p>
-            <h3 class="prod-name">Body Encaje Rosa</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>XS</span><span>S</span><span>M</span>
-              </div>
-              <p class="prod-price">$54.99</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="prod-card reveal" data-cat="deportivo" data-id="3" data-name="Body Sport Nude" data-price="39.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--3"></div>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="3" data-name="Body Sport Nude" data-price="39.99">Agregar al carrito</button>
-            </div>
-          </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Deportivo</p>
-            <h3 class="prod-name">Body Sport Nude</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>S</span><span>M</span><span>L</span><span>XL</span>
-              </div>
-              <p class="prod-price">$39.99</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="prod-card reveal" data-cat="limitada" data-id="4" data-name="Body Satén Dorado" data-price="89.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--4"></div>
-            <span class="prod-badge prod-badge--limited">Limitado</span>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="4" data-name="Body Satén Dorado" data-price="89.99">Agregar al carrito</button>
-            </div>
-          </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Ed. Limitada</p>
-            <h3 class="prod-name">Body Satén Dorado</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>XS</span><span>S</span><span>M</span>
-              </div>
-              <p class="prod-price">$89.99</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="prod-card reveal" data-cat="basicos" data-id="5" data-name="Body Manga Larga Blanco" data-price="34.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--5"></div>
-            <span class="prod-badge prod-badge--sale">-20%</span>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="5" data-name="Body Manga Larga Blanco" data-price="34.99">Agregar al carrito</button>
-            </div>
-          </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Básicos</p>
-            <h3 class="prod-name">Body Manga Larga Blanco</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>XS</span><span>S</span><span>M</span><span>L</span>
-              </div>
-              <div class="prod-price-wrap">
-                <p class="prod-price">$34.99</p>
-                <p class="prod-price-old">$43.99</p>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="prod-card reveal" data-cat="encaje" data-id="6" data-name="Body Encaje Negro Premium" data-price="69.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--6"></div>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="6" data-name="Body Encaje Negro Premium" data-price="69.99">Agregar al carrito</button>
-            </div>
-          </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Encaje</p>
-            <h3 class="prod-name">Body Encaje Negro Premium</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>S</span><span>M</span><span>L</span>
-              </div>
-              <p class="prod-price">$69.99</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="prod-card reveal" data-cat="deportivo" data-id="7" data-name="Body Deportivo Coral" data-price="44.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--7"></div>
-            <span class="prod-badge prod-badge--new">Nuevo</span>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="7" data-name="Body Deportivo Coral" data-price="44.99">Agregar al carrito</button>
-            </div>
-          </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Deportivo</p>
-            <h3 class="prod-name">Body Deportivo Coral</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span>
-              </div>
-              <p class="prod-price">$44.99</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="prod-card reveal" data-cat="limitada" data-id="8" data-name="Body Terciopelo Burdeos" data-price="99.99">
-          <div class="prod-card__img-wrap">
-            <div class="prod-card__img prod-img--8"></div>
-            <span class="prod-badge prod-badge--limited">Limitado</span>
-            <div class="prod-card__overlay">
-              <button class="btn-quick-add" data-id="8" data-name="Body Terciopelo Burdeos" data-price="99.99">Agregar al carrito</button>
-            </div>
-          </div>
-          <div class="prod-card__info">
-            <p class="prod-cat">Ed. Limitada</p>
-            <h3 class="prod-name">Body Terciopelo Burdeos</h3>
-            <div class="prod-bottom">
-              <div class="prod-sizes">
-                <span>XS</span><span>S</span><span>M</span>
-              </div>
-              <p class="prod-price">$99.99</p>
-            </div>
-          </div>
-        </article>
-
+          <p class="result-card__quote">"Nuestro producto se agotó en 3 días después del video de Karen. ¡Increíble!"</p>
+          <p class="result-card__author">— Fundador de la marca</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- POR QUÉ ELEGIRNOS -->
-  <section class="nosotros section" id="nosotros">
+  <!-- ═══════════════════════════ PLANES ═══════════════════════════ -->
+  <section class="plans section" id="planes">
     <div class="container">
-      <div class="section-header reveal">
-        <p class="section-eyebrow">Nuestra promesa</p>
-        <h2 class="section-title">Por qué elegirnos</h2>
+      <div class="section__header reveal-up">
+        <p class="section__eyebrow">Tarifas</p>
+        <h2 class="section__title">Planes que se <em>adaptan</em><br/>a tu marca</h2>
+        <p class="section__desc">Elige el plan ideal para tu estrategia de contenido. Todos incluyen revisiones y entrega profesional.</p>
       </div>
-      <div class="nosotros__grid">
-        <div class="feature-card reveal">
-          <div class="feature-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M5 12h14M12 5l7 7-7 7"/>
-            </svg>
+
+      <div class="plans__grid">
+        <!-- Plan 1: Starter -->
+        <div class="plan-card reveal-up" style="--delay:0s">
+          <div class="plan-card__top">
+            <div class="plan-card__icon">🌱</div>
+            <h3 class="plan-card__name">Starter</h3>
+            <div class="plan-card__price">
+              <span class="plan-card__currency">$</span>
+              <span class="plan-card__amount">80</span>
+              <span class="plan-card__period">USD</span>
+            </div>
+            <p class="plan-card__tagline">Perfecto para empezar</p>
           </div>
-          <h3>Envío Gratis</h3>
-          <p>En todos los pedidos mayores a $50. Entrega en 24-48h a toda España.</p>
+          <ul class="plan-card__features">
+            <li><span class="check">✓</span> 1 video UGC (60s)</li>
+            <li><span class="check">✓</span> 1 story de apoyo</li>
+            <li><span class="check">✓</span> Guión creativo incluido</li>
+            <li><span class="check">✓</span> 1 revisión</li>
+            <li><span class="check">✓</span> Entrega en 5 días</li>
+            <li><span class="check">✓</span> Derechos de uso digital</li>
+          </ul>
+          <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20me%20interesa%20el%20plan%20Starter%20%28%2480%20USD%29%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="btn btn--outline plan-card__cta">Solicitar ahora</a>
         </div>
-        <div class="feature-card reveal">
-          <div class="feature-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-              <polyline points="22,6 12,13 2,6"/>
-            </svg>
+
+        <!-- Plan 2: Esencial -->
+        <div class="plan-card reveal-up" style="--delay:0.1s">
+          <div class="plan-card__top">
+            <div class="plan-card__icon">🌸</div>
+            <h3 class="plan-card__name">Esencial</h3>
+            <div class="plan-card__price">
+              <span class="plan-card__currency">$</span>
+              <span class="plan-card__amount">150</span>
+              <span class="plan-card__period">USD</span>
+            </div>
+            <p class="plan-card__tagline">Para marcas en crecimiento</p>
           </div>
-          <h3>Devoluciones Fáciles</h3>
-          <p>30 días para cambios y devoluciones sin preguntas. Tu satisfacción es primero.</p>
+          <ul class="plan-card__features">
+            <li><span class="check">✓</span> 3 videos UGC (60s c/u)</li>
+            <li><span class="check">✓</span> 2 stories de apoyo</li>
+            <li><span class="check">✓</span> Brief creativo completo</li>
+            <li><span class="check">✓</span> Revisiones ilimitadas</li>
+            <li><span class="check">✓</span> Entrega en 7 días</li>
+            <li><span class="check">✓</span> Derechos de uso full</li>
+          </ul>
+          <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20me%20interesa%20el%20plan%20Esencial%20%28%24150%20USD%29%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="btn btn--outline plan-card__cta">Solicitar ahora</a>
         </div>
-        <div class="feature-card reveal">
-          <div class="feature-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-            </svg>
+
+        <!-- Plan 3: Pro (featured) -->
+        <div class="plan-card plan-card--featured reveal-up" style="--delay:0.2s">
+          <div class="plan-card__badge">⭐ Más popular</div>
+          <div class="plan-card__top">
+            <div class="plan-card__icon">🌟</div>
+            <h3 class="plan-card__name">Pro</h3>
+            <div class="plan-card__price">
+              <span class="plan-card__currency">$</span>
+              <span class="plan-card__amount">280</span>
+              <span class="plan-card__period">USD</span>
+            </div>
+            <p class="plan-card__tagline">El favorito de las marcas</p>
           </div>
-          <h3>Calidad Premium</h3>
-          <p>Materiales de primera selección. Cada body pasa por control de calidad riguroso.</p>
+          <ul class="plan-card__features">
+            <li><span class="check">✓</span> 6 videos UGC premium</li>
+            <li><span class="check">✓</span> 4 stories + 1 reel</li>
+            <li><span class="check">✓</span> Estrategia de contenido</li>
+            <li><span class="check">✓</span> Revisiones ilimitadas</li>
+            <li><span class="check">✓</span> Entrega en 10 días</li>
+            <li><span class="check">✓</span> Derechos de uso full</li>
+            <li><span class="check">✓</span> Subtítulos incluidos</li>
+          </ul>
+          <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20me%20interesa%20el%20plan%20Pro%20%28%24280%20USD%29%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="btn btn--primary plan-card__cta">Solicitar ahora</a>
         </div>
-        <div class="feature-card reveal">
-          <div class="feature-icon">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
-            </svg>
+
+        <!-- Plan 4: Premium -->
+        <div class="plan-card reveal-up" style="--delay:0.3s">
+          <div class="plan-card__top">
+            <div class="plan-card__icon">👑</div>
+            <h3 class="plan-card__name">Premium</h3>
+            <div class="plan-card__price">
+              <span class="plan-card__currency">$</span>
+              <span class="plan-card__amount">450</span>
+              <span class="plan-card__period">USD</span>
+            </div>
+            <p class="plan-card__tagline">Para marcas ambiciosas</p>
           </div>
-          <h3>Hecho con Amor</h3>
-          <p>Diseños originales creados para realzar tu figura. Moda consciente y sostenible.</p>
+          <ul class="plan-card__features">
+            <li><span class="check">✓</span> 10 videos UGC + ads</li>
+            <li><span class="check">✓</span> Stories + Reels ilimitados</li>
+            <li><span class="check">✓</span> Estrategia full de contenido</li>
+            <li><span class="check">✓</span> Revisiones ilimitadas</li>
+            <li><span class="check">✓</span> Entrega en 14 días</li>
+            <li><span class="check">✓</span> Derechos de uso full + ads</li>
+            <li><span class="check">✓</span> Llamada de briefing 1:1</li>
+          </ul>
+          <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20me%20interesa%20el%20plan%20Premium%20%28%24450%20USD%29%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="btn btn--outline plan-card__cta">Solicitar ahora</a>
+        </div>
+      </div>
+
+      <div class="plans__note reveal-up">
+        <p>¿Necesitas algo personalizado? <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20quisiera%20cotizar%20un%20plan%20personalizado" target="_blank" rel="noopener">Escríbeme y creamos tu plan ideal →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACTO ═══════════════════════════ -->
+  <section class="contact section" id="contacto">
+    <div class="blob blob--5"></div>
+    <div class="container contact__inner">
+      <div class="contact__text reveal-left">
+        <p class="section__eyebrow">Contacto</p>
+        <h2 class="section__title">¿Lista para crear <em>juntos</em>? ✦</h2>
+        <p class="contact__desc">Estoy disponible para nuevas colaboraciones. Escríbeme por WhatsApp o sígueme en Instagram para ver mi trabajo más reciente.</p>
+        <div class="contact__links">
+          <a href="https://wa.me/573012558898" target="_blank" rel="noopener" class="contact__link contact__link--wa">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.091.538 4.059 1.478 5.772L0 24l6.395-1.667A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.67-.513-5.197-1.407l-.372-.22-3.797.993.997-3.693-.241-.381A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            +57 301 255 8898
+          </a>
+          <a href="https://instagram.com/karencorrales" target="_blank" rel="noopener" class="contact__link contact__link--ig">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            @karencorrales
+          </a>
+        </div>
+      </div>
+      <div class="contact__form-wrap reveal-right">
+        <div class="contact__card">
+          <h3>Escríbeme ahora ✦</h3>
+          <p>Cuéntame sobre tu marca y te respondo en menos de 24h.</p>
+          <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20me%20gustar%C3%ADa%20hablar%20de%20una%20colaboraci%C3%B3n%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="btn btn--primary btn--full">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.091.538 4.059 1.478 5.772L0 24l6.395-1.667A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.67-.513-5.197-1.407l-.372-.22-3.797.993.997-3.693-.241-.381A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            Contactar por WhatsApp
+          </a>
+          <div class="contact__divider">o</div>
+          <a href="https://instagram.com/karencorrales" target="_blank" rel="noopener" class="btn btn--ig btn--full">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Ver Instagram
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- BANNER PROMO -->
-  <section class="promo-banner reveal">
-    <div class="promo-banner__bg"></div>
-    <div class="container promo-banner__content">
-      <p class="section-eyebrow">Oferta especial</p>
-      <h2>20% de descuento<br />en tu primera compra</h2>
-      <p>Usa el código <strong>BODYS20</strong> al finalizar tu pedido</p>
-      <a href="#productos" class="btn btn--primary">Comprar ahora</a>
-    </div>
-  </section>
-
-  <!-- NEWSLETTER -->
-  <section class="newsletter section" id="contacto">
-    <div class="container">
-      <div class="newsletter__inner reveal">
-        <div class="newsletter__text">
-          <p class="section-eyebrow">Mantente al día</p>
-          <h2>Únete a nuestra comunidad</h2>
-          <p>Recibe primero las nuevas colecciones, ofertas exclusivas y consejos de moda.</p>
-        </div>
-        <form class="newsletter__form" id="newsletterForm">
-          <div class="form-group">
-            <input type="email" placeholder="Tu correo electrónico" required />
-            <button type="submit" class="btn btn--primary">Suscribirme</button>
-          </div>
-          <p class="form-note">Sin spam, solo lo mejor. Puedes darte de baja cuando quieras.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a href="#" class="footer__logo">BODYS<span>.</span></a>
-          <p>Moda que te define. Colecciones exclusivas de bodys para cada mujer y cada momento.</p>
-          <div class="footer__social">
-            <a href="#" aria-label="Instagram">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-              </svg>
-            </a>
-            <a href="#" aria-label="TikTok">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/>
-              </svg>
-            </a>
-            <a href="#" aria-label="Pinterest">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.27-5.35 1.27-5.35s-.32-.65-.32-1.61c0-1.51.88-2.64 1.97-2.64.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.64-.26 1.09.54 1.97 1.6 1.97 1.92 0 3.4-2.02 3.4-4.95 0-2.59-1.86-4.4-4.51-4.4-3.07 0-4.87 2.3-4.87 4.68 0 .93.36 1.92.8 2.46.09.11.1.2.07.31-.08.34-.27 1.09-.3 1.24-.05.2-.17.24-.38.15-1.42-.66-2.3-2.75-2.3-4.43 0-3.6 2.61-6.9 7.53-6.9 3.95 0 7.02 2.82 7.02 6.58 0 3.92-2.47 7.08-5.91 7.08-1.15 0-2.24-.6-2.61-1.3l-.71 2.64c-.26.99-.95 2.22-1.41 2.97.06.02.12.03.18.04.54.12 1.1.18 1.67.18 5.52 0 10-4.48 10-10S17.52 2 12 2z"/>
-              </svg>
-            </a>
-          </div>
-        </div>
-
-        <div class="footer__links">
-          <h4>Colecciones</h4>
-          <ul>
-            <li><a href="#" data-filter="basicos">Básicos Premium</a></li>
-            <li><a href="#" data-filter="encaje">Encaje & Seda</a></li>
-            <li><a href="#" data-filter="deportivo">Deportivo</a></li>
-            <li><a href="#" data-filter="limitada">Edición Limitada</a></li>
-          </ul>
-        </div>
-
-        <div class="footer__links">
-          <h4>Ayuda</h4>
-          <ul>
-            <li><a href="#">Guía de tallas</a></li>
-            <li><a href="#">Envíos y devoluciones</a></li>
-            <li><a href="#">FAQ</a></li>
-            <li><a href="#">Contacto</a></li>
-          </ul>
-        </div>
-
-        <div class="footer__links">
-          <h4>Empresa</h4>
-          <ul>
-            <li><a href="#">Sobre nosotros</a></li>
-            <li><a href="#">Sostenibilidad</a></li>
-            <li><a href="#">Blog</a></li>
-            <li><a href="#">Afiliados</a></li>
-          </ul>
-        </div>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">Karen <span>Corrales</span></p>
+        <p class="footer__tagline">UGC Creator · Brand Storyteller</p>
       </div>
-
-      <div class="footer__bottom">
-        <p>&copy; 2026 BODYS. Todos los derechos reservados.</p>
-        <div class="footer__legal">
-          <a href="#">Privacidad</a>
-          <a href="#">Términos</a>
-          <a href="#">Cookies</a>
-        </div>
+      <nav class="footer__nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#metricas">Métricas</a>
+        <a href="#planes">Planes</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://wa.me/573012558898" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.091.538 4.059 1.478 5.772L0 24l6.395-1.667A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.67-.513-5.197-1.407l-.372-.22-3.797.993.997-3.693-.241-.381A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        </a>
+        <a href="https://instagram.com/karencorrales" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
       </div>
+    </div>
+    <div class="footer__bottom">
+      <p>Hecho con ♡ por Karen Corrales · 2024</p>
     </div>
   </footer>
 
-  <!-- CARRITO LATERAL -->
-  <div class="cart-overlay" id="cartOverlay"></div>
-  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras">
-    <div class="cart-drawer__header">
-      <h2>Tu carrito <span id="cartCount">(0)</span></h2>
-      <button class="cart-close" id="cartClose" aria-label="Cerrar carrito">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="18" y1="6" x2="6" y2="18"/>
-          <line x1="6" y1="6" x2="18" y2="18"/>
-        </svg>
-      </button>
-    </div>
-    <div class="cart-drawer__items" id="cartItems">
-      <div class="cart-empty" id="cartEmpty">
-        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
-          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <path d="M16 10a4 4 0 01-8 0"/>
-        </svg>
-        <p>Tu carrito está vacío</p>
-        <a href="#productos" class="btn btn--primary" id="continueShopping">Ver productos</a>
-      </div>
-    </div>
-    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
-      <div class="cart-subtotal">
-        <span>Subtotal</span>
-        <span id="cartSubtotal">$0.00</span>
-      </div>
-      <div class="cart-shipping">
-        <span>Envío</span>
-        <span id="cartShipping">Gratis</span>
-      </div>
-      <div class="cart-total">
-        <span>Total</span>
-        <span id="cartTotal">$0.00</span>
-      </div>
-      <button class="btn btn--primary btn--full">Finalizar compra</button>
-      <button class="btn btn--ghost btn--full" id="continueBtn">Seguir comprando</button>
-    </div>
-  </aside>
+  <!-- ═══════════════════════════ FLOATING WHATSAPP ═══════════════════════════ -->
+  <a href="https://wa.me/573012558898?text=Hola%20Karen%2C%20me%20interesa%20trabajar%20contigo%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="wa-float" aria-label="Contactar por WhatsApp">
+    <div class="wa-float__pulse"></div>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.091.538 4.059 1.478 5.772L0 24l6.395-1.667A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.67-.513-5.197-1.407l-.372-.22-3.797.993.997-3.693-.241-.381A9.955 9.955 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+    </svg>
+  </a>
 
-  <!-- TOAST -->
-  <div class="toast" id="toast"></div>
-
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
