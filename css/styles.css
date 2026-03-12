@@ -695,6 +695,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   align-items: start;
   margin-bottom: 2rem;
 }
+.plans__grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
 .plan-card {
   background: var(--white);
   border-radius: var(--radius-lg);
@@ -771,6 +774,13 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   line-height: 1.4;
 }
 .plan-card__features li.disabled { opacity: .45; }
+.plan-card__features li.plan-card__detail {
+  font-size: .75rem;
+  color: var(--pink-mid);
+  padding-left: 1.6rem;
+  margin-top: -.4rem;
+  font-style: italic;
+}
 .plans__note {
   text-align: center;
   color: var(--gray-text);
@@ -937,7 +947,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 @media (max-width: 1024px) {
   .portfolio__grid { grid-template-columns: repeat(2, 1fr); }
   .metrics__grid { grid-template-columns: repeat(2, 1fr); }
-  .plans__grid { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
+  .plans__grid,
+  .plans__grid--4 { grid-template-columns: repeat(2, 1fr); }
   .plan-card--featured { transform: none; }
   .plan-card--featured:hover { transform: translateY(-6px); }
 }
@@ -977,6 +988,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 @media (max-width: 560px) {
   .portfolio__grid { grid-template-columns: 1fr; }
   .metrics__grid { grid-template-columns: 1fr 1fr; }
+  .plans__grid,
+  .plans__grid--4 { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
   .hero__actions { flex-direction: column; align-items: center; }
   .footer__inner { flex-direction: column; align-items: flex-start; }
   .footer__social { margin-left: 0; }
